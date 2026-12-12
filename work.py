@@ -134,13 +134,17 @@
 # print(f"Today, {story_mc} got some free time. In his free time he tought to have a list of his shopping. In the shopping he bought {quantity1_1} {item1}/s which cost {total1}$ and {quantity2_2} {item2}/s which cost him {total2}$ ")
 # print(f"So, in shopping {story_mc} spend {total}$")
 
-    #part 5.3 (inport math)
+#     #part 5.3 (inport math)
 
-import math
+# import math
 
-x = float(input("type a num so that python can make a squer root:  "))
-y = math.sqrt(x)
-print(f"So, the squer root of {x} is {y}.")
+# x = float(input("type a num so that python can make a squer root:  "))
+# y = math.sqrt(x)
+# print(f"So, the squer root of {x} is {y}.")
+
+#     #part 5.4 (Circle)
+
+
 
 
 
