@@ -135,6 +135,4 @@ total = total1 + total2
 
 print(f"Today, {story_mc} got some free time. In his free time he tought to have a list of his shopping. In the shopping he bought {quantity1_1} {item1}/s which cost {total1}$ and {quantity2_2} {item2}/s which cost him {total2}$ ")
 print(f"So, in shopping {story_mc} spend {total}$")
-   
-
-
+print(f"hello {story_mc}!")
