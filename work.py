@@ -115,22 +115,32 @@
 
 # print(f"So, the area is {area}cm²")
 
-  #part 5.2 (DAILY CAL.)
-story_mc = input("To continue our story please tell us your name:  ")
-item1 = input("Also what do u want to buy:  ")
-quantity1 = float(input(f"Also how many {item1} do u want to buy:  "))
-prize1 = float(input(f"What wil be the prize of a {item1}:  "))
-quantity1_1 = int(quantity1)
-total1 = quantity1 * prize1
+#   #part 5.2 (DAILY CAL.)
+# story_mc = input("To continue our story please tell us your name:  ")
+# item1 = input("Also what do u want to buy:  ")
+# quantity1 = float(input(f"Also how many {item1} do u want to buy:  "))
+# prize1 = float(input(f"What wil be the prize of a {item1}:  "))
+# quantity1_1 = int(quantity1)
+# total1 = quantity1 * prize1
 
-item2 = input("Now for your second item:  ")
-quantity2 = float(input(f"and how many {item2} do u want to buy:  "))
-prize2 = float(input(f"What wil be the prize of a {item2}:  "))
-total2 = quantity2 * prize2
-quantity2_2 = int(quantity2)
+# item2 = input("Now for your second item:  ")
+# quantity2 = float(input(f"and how many {item2} do u want to buy:  "))
+# prize2 = float(input(f"What wil be the prize of a {item2}:  "))
+# total2 = quantity2 * prize2
+# quantity2_2 = int(quantity2)
 
-total = total1 + total2
+# total = total1 + total2
 
-print(f"Today, {story_mc} got some free time. In his free time he tought to have a list of his shopping. In the shopping he bought {quantity1_1} {item1}/s which cost {total1}$ and {quantity2_2} {item2}/s which cost him {total2}$ ")
-print(f"So, in shopping {story_mc} spend {total}$")
+# print(f"Today, {story_mc} got some free time. In his free time he tought to have a list of his shopping. In the shopping he bought {quantity1_1} {item1}/s which cost {total1}$ and {quantity2_2} {item2}/s which cost him {total2}$ ")
+# print(f"So, in shopping {story_mc} spend {total}$")
+
+    #part 5.3 (inport math)
+
+import math
+
+x = float(input("type a num so that python can make a squer root:  "))
+y = math.sqrt(x)
+print(f"So, the squer root of {x} is {y}.")
+
+
 
