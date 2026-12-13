@@ -144,6 +144,17 @@
 
 #     #part 5.4 (Circle)
 
+# import math
+
+# print("Today, we will learn that how to calculate the area of a circle. As we all know that the equation of the circle is πr².")
+# print("Now imagine a circle")
+
+# r = float(input("Now write the radius of your cicle:  "))
+
+# area = math.pi * (r ** 2)
+
+# print(f"So, after the calculation. Python says that the area of your imagined circle is {round(area , 3)}")
+
 
 
 
