@@ -142,7 +142,7 @@ x = float(input("type a num so that python can make a squer root:  "))
 y = math.sqrt(x)
 print(f"So, the squer root of {x} is {y}.")
 
-    part 5.4 (Circle)
+    #part 5.4 (Circle)
 
 import math
 
