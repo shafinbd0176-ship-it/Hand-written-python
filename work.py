@@ -88,7 +88,7 @@ else:
 
 print("tell me your name.")
 name = input("ans: ")
-age = float(input("also age: "))
+age = int(input("also age: "))
 
 user_age = age
 user_name = name
@@ -105,7 +105,7 @@ print(f"But after 2.34 years later his age will be {user_age}")
 
   #part 5.1 (AREA CAL.)
 
-print("Now I will lear doing some math using python.")
+print("Now I will learn doing some math using python.")
 print("Firstly area of a squer")
 
 lenght = float(input("Write a lenght of your squer:  "))
@@ -140,7 +140,7 @@ import math
 
 x = float(input("type a num so that python can make a squer root:  "))
 y = math.sqrt(x)
-print(f"So, the squer root of {x} is {y}.")
+print(f"So, the squer root of {x} is {round(y , 3)}.")
 
     #part 5.4 (Circle)
 
